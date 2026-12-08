@@ -386,6 +386,36 @@ with agents_tab:
     )
 
     # --------------------------------------------------
+    # AUTONOMOUS MODE: LLM chooses which tools to call
+    # --------------------------------------------------
+
+    if st.button(
+        "Run Autonomous Agent (LLM-driven)",
+        key="run_langchain_agent",
+    ):
+        try:
+            from agent import run_email_agent
+
+            with st.spinner("Agent is working..."):
+                summary, agent_drafts, _ = run_email_agent(generate_reply)
+
+            st.success(summary)
+
+            for draft in agent_drafts.values():
+                with st.expander(f"Draft: {draft['subject']}"):
+                    st.write("**To:**", draft["sender"])
+                    st.text_area(
+                        "Reply draft:",
+                        value=draft["reply"],
+                        height=180,
+                        key=f"agent_draft_{draft['draft_id']}",
+                    )
+        except Exception as error:
+            st.error(f"Agent failed: {error}")
+
+    st.divider()
+
+    # --------------------------------------------------
     # STEP 1: FETCH AND CLASSIFY EMAILS
     # --------------------------------------------------
 

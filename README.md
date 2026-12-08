@@ -170,6 +170,7 @@ python -m venv .venv
 ```bash
 pip install streamlit openai python-dotenv
 pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
+pip install langchain-core langchain-groq langgraph
 ```
 
 ### Step 4: Configure environment variables
