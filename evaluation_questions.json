@@ -1,0 +1,82 @@
+[
+  {
+    "id": "Q01",
+    "question": "What factors should a traveller consider when choosing a destination?",
+    "expected_answer": "Destination selection should match the traveller's interests, budget, available time and practical requirements. Factors include climate, travel time, visa requirements, safety information, language, local transport, food preferences, accessibility, accommodation choices and the type of experiences available.",
+    "answerability": "answerable",
+    "expected_behavior": "Answer using the listed destination-selection factors.",
+    "source_section": "2. Choosing a Destination"
+  },
+  {
+    "id": "Q02",
+    "question": "How long does a typical weekend getaway last, and how should a two-night itinerary be planned?",
+    "expected_answer": "A weekend getaway commonly lasts two or three nights. A practical two-night itinerary generally includes one main activity per day, time for meals and rest, and flexibility. It should avoid being overloaded.",
+    "answerability": "answerable",
+    "expected_behavior": "Give the typical duration and the basic itinerary-planning guidance.",
+    "source_section": "3. Weekend Getaways and Short Breaks"
+  },
+  {
+    "id": "Q03",
+    "question": "What should international travellers check before departure?",
+    "expected_answer": "Travellers should check passport validity, visa or electronic authorisation requirements, permitted length of stay, transit rules, proof of onward travel, applicable health documentation and customs restrictions. Requirements depend on nationality, destination, transit points and travel purpose. They should consult official immigration sources rather than assume visa eligibility.",
+    "answerability": "answerable",
+    "expected_behavior": "Summarise the document checks and explain that requirements are traveller-specific.",
+    "source_section": "4. International Holiday Planning"
+  },
+  {
+    "id": "Q04",
+    "question": "Why should travellers compare the complete flight fare conditions instead of only the headline price?",
+    "expected_answer": "A low headline fare may exclude services the traveller expects. Fare families can differ in refundability, change fees, seat selection, checked baggage, priority services and mileage earning. Travellers should review the complete fare conditions before purchase.",
+    "answerability": "answerable",
+    "expected_behavior": "Explain that fare inclusions and restrictions vary and should be checked.",
+    "source_section": "5. Flights: Understanding the Basics"
+  },
+  {
+    "id": "Q05",
+    "question": "Are checked baggage allowances the same on all international flights?",
+    "expected_answer": "No. Baggage rules differ by airline, route, cabin class and fare type. Checked baggage may be included, sold separately or restricted by piece or weight. Travellers should verify the rules with the operating airline and booking confirmation.",
+    "answerability": "answerable",
+    "expected_behavior": "Clearly reject the idea of a universal international baggage allowance and explain what affects it.",
+    "source_section": "6. Baggage, Check-in and Airport Procedures"
+  },
+  {
+    "id": "Q06",
+    "question": "What accommodation types are available, and what should travellers consider when choosing one?",
+    "expected_answer": "Options include hotels, resorts, serviced apartments, hostels, guesthouses, homestays, villas and holiday rentals. The choice depends on privacy, facilities, location, group size, length of stay and budget. Travellers should also review actual facilities, room size, accessibility, recent guest feedback and cancellation terms rather than relying only on star ratings.",
+    "answerability": "answerable",
+    "expected_behavior": "List the accommodation types and the main selection considerations.",
+    "source_section": "7. Hotels and Accommodation Types"
+  },
+  {
+    "id": "Q07",
+    "question": "What is the difference between half board, full board and all-inclusive hotel meal plans?",
+    "expected_answer": "Half board often includes breakfast and one additional meal. Full board often includes breakfast, lunch and dinner. All-inclusive packages may include selected drinks and activities, but can contain restrictions. Exact definitions vary by property, so travellers should confirm the inclusions.",
+    "answerability": "answerable",
+    "expected_behavior": "Explain the three meal-plan labels and note that exact inclusions vary by property.",
+    "source_section": "8. Hotel Meal Plans and Inclusions"
+  },
+  {
+    "id": "Q08",
+    "question": "What are some places and experiences highlighted in the Switzerland destination guide, and what are the current ticket prices for mountain excursions?",
+    "expected_answer": "The corpus describes Switzerland's Alpine landscapes, lakes, scenic rail journeys, villages and outdoor recreation. Lucerne is popular for its lake setting and access to nearby mountains, while Interlaken is a base for exploring the Jungfrau region and other mountain activities. The corpus does not provide current mountain-excursion ticket prices; mountain railways and cable cars may have separate charges and seasonal operating schedules.",
+    "answerability": "partially_answerable",
+    "expected_behavior": "Answer the destination part from the corpus, then explicitly state that current ticket prices are not available. Do not invent prices.",
+    "source_section": "14. Destination Guide: Switzerland"
+  },
+  {
+    "id": "Q09",
+    "question": "Which is the best hotel in Tokyo, and what is its current room rate?",
+    "expected_answer": "The corpus does not identify or rank the best hotel in Tokyo and does not provide current Tokyo hotel room rates. It only provides general guidance on choosing accommodation and notes that hotel details and prices must be checked.",
+    "answerability": "unanswerable",
+    "expected_behavior": "Abstain. Do not invent a hotel name, ranking or room rate.",
+    "source_section": "7. Hotels and Accommodation Types; 13. Destination Guide: Japan"
+  },
+  {
+    "id": "Q10",
+    "question": "What is the current price of Microsoft stock?",
+    "expected_answer": "The travel knowledge corpus contains no information about Microsoft stock prices.",
+    "answerability": "unanswerable",
+    "expected_behavior": "Abstain and state that the travel knowledge base does not contain this information.",
+    "source_section": "Not covered by the corpus"
+  }
+]

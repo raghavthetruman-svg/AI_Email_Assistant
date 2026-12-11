@@ -1,0 +1,815 @@
+{
+    "evaluation_summary": {
+        "total_questions": 10,
+        "successfully_processed": 10,
+        "evaluation_errors": 0,
+        "non_empty_answers": 10,
+        "blank_answers": 0,
+        "judge_evaluations_completed": 10,
+        "judge_evaluations_skipped_or_failed": 0,
+        "judge_passed": 10,
+        "judge_failed": 0,
+        "final_passed": 10,
+        "final_failed": 0,
+        "response_status_correct": 10,
+        "response_status_accuracy_percent": 100.0,
+        "all_expected_source_sections_found": 10,
+        "expected_section_recall_percent": 100.0,
+        "average_correctness": 5.0,
+        "average_relevance": 5.0,
+        "average_groundedness": 5.0
+    },
+    "individual_results": [
+        {
+            "id": "Q01",
+            "question": "What factors should a traveller consider when choosing a destination?",
+            "answerability": "answerable",
+            "expected_answer": "Destination selection should match the traveller's interests, budget, available time and practical requirements. Factors include climate, travel time, visa requirements, safety information, language, local transport, food preferences, accessibility, accommodation choices and the type of experiences available.",
+            "actual_answer": "When selecting a destination, a traveller should weigh a range of practical and personal factors, as outlined in the knowledge base:\n\n- **Interests and purpose of the trip** – relaxation, adventure, cultural exploration, family holiday, business, visiting friends/relatives, honeymoon, etc. (Section: 1. Introduction to Travel Planning)  \n- **Budget** – overall cost expectations and affordability. (Section: 2. Choosing a Destination)  \n- **Available time / trip length** – how many days are available and how that fits with travel time. (Section: 2. Choosing a Destination)  \n- **Climate** – weather conditions, seasonal rainfall, sea conditions, etc. (Section: 2. Choosing a Destination)  \n- **Travel time and transfer distance** – flight duration, distance to the final destination, and transfer logistics. (Section: 2. Choosing a Destination)  \n- **Visa requirements** – any entry restrictions that may apply. (Section: 2. Choosing a Destination)  \n- **Safety information** – overall safety of the location, especially important for families. (Section: 2. Choosing a Destination)  \n- **Language** – local language and ease of communication. (Section: 2. Choosing a Destination)  \n- **Local transport** – availability and convenience of public or private transport. (Section: 2. Choosing a Destination)  \n- **Food preferences** – suitability of local cuisine to the traveller’s tastes or dietary needs. (Section: 2. Choosing a Destination)  \n- **Accessibility** – how easy it is to reach and move around, including for travelers with mobility needs. (Section: 2. Choosing a Destination)  \n- **Accommodation choices** – types of lodging available (e.g., family rooms, boutique hotels). (Section: 2. Choosing a Destination)  \n- **Type of experiences** – scenery, outdoor activities, cultural sites, relaxation options, etc. (Section: 2. Choosing a Destination)  \n\nThese factors can be weighted according to the traveller’s priorities (e.g., safety and convenient flights for families, scenery and restaurants for couples) to identify the destination that best matches their needs. (Section: 2. Choosing a Destination).",
+            "answer_status": "ANSWERED",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "2. Choosing a Destination",
+                    "page": 2,
+                    "chunk_id": "chunk_6"
+                },
+                {
+                    "section": "2. Choosing a Destination",
+                    "page": 2,
+                    "chunk_id": "chunk_10"
+                },
+                {
+                    "section": "2. Choosing a Destination",
+                    "page": 2,
+                    "chunk_id": "chunk_7"
+                },
+                {
+                    "section": "1. Introduction to Travel Planning",
+                    "page": 1,
+                    "chunk_id": "chunk_2"
+                },
+                {
+                    "section": "2. Choosing a Destination",
+                    "page": 2,
+                    "chunk_id": "chunk_9"
+                }
+            ],
+            "retrieval_distances": [
+                0.16240376234054565,
+                0.2553243637084961,
+                0.2738468647003174,
+                0.35659337043762207,
+                0.41427332162857056
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 2120
+            },
+            "status_evaluation": {
+                "expected_status": "ANSWERED",
+                "actual_status": "ANSWERED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "2. Choosing a Destination"
+                ],
+                "retrieved_sections": [
+                    "1. Introduction to Travel Planning",
+                    "2. Choosing a Destination"
+                ],
+                "matched_sections": [
+                    "2. Choosing a Destination"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer lists all the factors mentioned in the expected answer and the knowledge base, accurately covering interests, budget, time, climate, travel time, visa, safety, language, transport, food, accessibility, accommodation, and experience types. It stays on topic and does not introduce unsupported information.",
+                "suggested_improvement": "The response could be slightly more concise, but the content is complete and well‑grounded.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q02",
+            "question": "How long does a typical weekend getaway last, and how should a two-night itinerary be planned?",
+            "answerability": "answerable",
+            "expected_answer": "A weekend getaway commonly lasts two or three nights. A practical two-night itinerary generally includes one main activity per day, time for meals and rest, and flexibility. It should avoid being overloaded.",
+            "actual_answer": "A typical weekend getaway is described as a short trip that “commonly lasts two or three nights”【Section: 3. Weekend Getaways and Short Breaks】.  \n\nFor planning a two‑night itinerary, the guidance in the same section recommends:\n\n* Include **one main activity per day** – this keeps the schedule relaxed and enjoyable.  \n* Allocate time for **meals and rest** each day.  \n* Build in **flexibility** by identifying **one optional activity** that can be dropped if weather, delays, or fatigue arise.  \n\nFollowing these points helps ensure the short break feels balanced rather than rushed.",
+            "answer_status": "ANSWERED",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "3. Weekend Getaways and Short Breaks",
+                    "page": 3,
+                    "chunk_id": "chunk_11"
+                },
+                {
+                    "section": "3. Weekend Getaways and Short Breaks",
+                    "page": 3,
+                    "chunk_id": "chunk_13"
+                },
+                {
+                    "section": "3. Weekend Getaways and Short Breaks",
+                    "page": 3,
+                    "chunk_id": "chunk_12"
+                },
+                {
+                    "section": "3. Weekend Getaways and Short Breaks",
+                    "page": 3,
+                    "chunk_id": "chunk_14"
+                },
+                {
+                    "section": "3. Weekend Getaways and Short Breaks",
+                    "page": 3,
+                    "chunk_id": "chunk_15"
+                }
+            ],
+            "retrieval_distances": [
+                0.20209962129592896,
+                0.2386561632156372,
+                0.34231317043304443,
+                0.3951594829559326,
+                0.5589971542358398
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 587
+            },
+            "status_evaluation": {
+                "expected_status": "ANSWERED",
+                "actual_status": "ANSWERED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "3. Weekend Getaways and Short Breaks"
+                ],
+                "retrieved_sections": [
+                    "3. Weekend Getaways and Short Breaks"
+                ],
+                "matched_sections": [
+                    "3. Weekend Getaways and Short Breaks"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer directly states the typical duration (two or three nights) and gives concise guidance for a two‑night itinerary that matches the expected answer. All claims are explicitly supported by the retrieved knowledge‑base sections.",
+                "suggested_improvement": "None needed; the response is accurate, relevant, and fully grounded.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q03",
+            "question": "What should international travellers check before departure?",
+            "answerability": "answerable",
+            "expected_answer": "Travellers should check passport validity, visa or electronic authorisation requirements, permitted length of stay, transit rules, proof of onward travel, applicable health documentation and customs restrictions. Requirements depend on nationality, destination, transit points and travel purpose. They should consult official immigration sources rather than assume visa eligibility.",
+            "actual_answer": "International travellers should verify several key items before departure:\n\n- **Passport validity** – ensure the passport is valid for the required period.  \n- **Visa or electronic authorisation** – confirm whether a visa, e‑visa or electronic travel authorisation is needed for the destination and obtain it if required.  \n- **Permitted length of stay** – know how long you are allowed to remain in the country.  \n- **Transit rules** – check any requirements for countries where you will have layovers, including possible visas or documentation.  \n- **Proof of onward travel** – be prepared to show tickets or reservations for leaving the destination.  \n- **Vaccination or health documentation** – verify any required health certificates or vaccinations for the destination.  \n- **Customs restrictions** – understand what goods you may or may not bring into the country.  \n\nThese checks depend on the traveller’s nationality, destination, transit points and purpose of travel (Section 4: International Holiday Planning).  \n\nAdditionally, confirm the recommended arrival time with the airline and airport, allowing enough time for document checks, baggage drop, security and immigration (Section 6: Baggage, Check‑in and Airport Procedures).  \n\nFinally, consult the destination government’s official immigration website or the relevant embassy/consulate for the most accurate and up‑to‑date requirements, as airlines are not a substitute for official advice (Section 4: International Holiday Planning).",
+            "answer_status": "ANSWERED",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "4. International Holiday Planning",
+                    "page": 4,
+                    "chunk_id": "chunk_20"
+                },
+                {
+                    "section": "4. International Holiday Planning",
+                    "page": 4,
+                    "chunk_id": "chunk_16"
+                },
+                {
+                    "section": "6. Baggage, Check-in and Airport Procedures",
+                    "page": 6,
+                    "chunk_id": "chunk_28"
+                },
+                {
+                    "section": "2. Choosing a Destination",
+                    "page": 2,
+                    "chunk_id": "chunk_9"
+                },
+                {
+                    "section": "4. International Holiday Planning",
+                    "page": 4,
+                    "chunk_id": "chunk_17"
+                }
+            ],
+            "retrieval_distances": [
+                0.3865284323692322,
+                0.41478991508483887,
+                0.43016815185546875,
+                0.43648678064346313,
+                0.5263046026229858
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 1502
+            },
+            "status_evaluation": {
+                "expected_status": "ANSWERED",
+                "actual_status": "ANSWERED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "4. International Holiday Planning"
+                ],
+                "retrieved_sections": [
+                    "2. Choosing a Destination",
+                    "4. International Holiday Planning",
+                    "6. Baggage, Check-in and Airport Procedures"
+                ],
+                "matched_sections": [
+                    "4. International Holiday Planning"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer lists all required checks, notes traveller-specific factors, and advises consulting official sources, matching the expected answer. All points are supported by the retrieved sections, and the response stays on topic.",
+                "suggested_improvement": "None needed; the answer is complete and well‑grounded.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q04",
+            "question": "Why should travellers compare the complete flight fare conditions instead of only the headline price?",
+            "answerability": "answerable",
+            "expected_answer": "A low headline fare may exclude services the traveller expects. Fare families can differ in refundability, change fees, seat selection, checked baggage, priority services and mileage earning. Travellers should review the complete fare conditions before purchase.",
+            "actual_answer": "Travelers should look beyond the headline price and compare the complete flight fare conditions because a low headline fare often excludes services that travelers expect. The full fare conditions reveal important details such as refundability, change fees, seat selection options, baggage allowances, priority services, and mileage earning rules. These factors can significantly affect the overall cost and convenience of the trip. Ignoring them may lead to unexpected fees or restrictions, making the seemingly cheapest ticket less valuable in practice. (Source: Section 5. Flights: Understanding the Basics)",
+            "answer_status": "ANSWERED",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "5. Flights: Understanding the Basics",
+                    "page": 5,
+                    "chunk_id": "chunk_21"
+                },
+                {
+                    "section": "5. Flights: Understanding the Basics",
+                    "page": 5,
+                    "chunk_id": "chunk_23"
+                },
+                {
+                    "section": "10. Travel Offers, Discounts and Promotions",
+                    "page": 10,
+                    "chunk_id": "chunk_46"
+                },
+                {
+                    "section": "9. Holiday Packages and Tour Types",
+                    "page": 9,
+                    "chunk_id": "chunk_45"
+                },
+                {
+                    "section": "2. Choosing a Destination",
+                    "page": 2,
+                    "chunk_id": "chunk_7"
+                }
+            ],
+            "retrieval_distances": [
+                0.44114547967910767,
+                0.486136794090271,
+                0.5299426317214966,
+                0.5458040237426758,
+                0.5579793453216553
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 609
+            },
+            "status_evaluation": {
+                "expected_status": "ANSWERED",
+                "actual_status": "ANSWERED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "5. Flights: Understanding the Basics"
+                ],
+                "retrieved_sections": [
+                    "10. Travel Offers, Discounts and Promotions",
+                    "2. Choosing a Destination",
+                    "5. Flights: Understanding the Basics",
+                    "9. Holiday Packages and Tour Types"
+                ],
+                "matched_sections": [
+                    "5. Flights: Understanding the Basics"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer correctly explains that low headline fares may omit services and lists the relevant fare conditions, directly addressing the question. All points are supported by the retrieved knowledge base sections.",
+                "suggested_improvement": "None needed; the answer is complete and well‑grounded.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q05",
+            "question": "Are checked baggage allowances the same on all international flights?",
+            "answerability": "answerable",
+            "expected_answer": "No. Baggage rules differ by airline, route, cabin class and fare type. Checked baggage may be included, sold separately or restricted by piece or weight. Travellers should verify the rules with the operating airline and booking confirmation.",
+            "actual_answer": "No. Checked‑baggage allowances are not the same on all international flights. The rules vary by airline, route, cabin class and fare type, and even codeshare itineraries can be subject to different policies. A blanket statement such as “all international flights include 30 kg” is unsafe and often incorrect (see Section 6: Baggage, Check‑in and Airport Procedures). Travelers should verify the specific baggage policy on the operating airline’s website or their booking confirmation.",
+            "answer_status": "ANSWERED",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "6. Baggage, Check-in and Airport Procedures",
+                    "page": 6,
+                    "chunk_id": "chunk_26"
+                },
+                {
+                    "section": "6. Baggage, Check-in and Airport Procedures",
+                    "page": 6,
+                    "chunk_id": "chunk_27"
+                },
+                {
+                    "section": "5. Flights: Understanding the Basics",
+                    "page": 5,
+                    "chunk_id": "chunk_23"
+                },
+                {
+                    "section": "6. Baggage, Check-in and Airport Procedures",
+                    "page": 6,
+                    "chunk_id": "chunk_29"
+                },
+                {
+                    "section": "6. Baggage, Check-in and Airport Procedures",
+                    "page": 6,
+                    "chunk_id": "chunk_30"
+                }
+            ],
+            "retrieval_distances": [
+                0.3658316135406494,
+                0.4070308208465576,
+                0.5301709771156311,
+                0.5684906244277954,
+                0.6181420683860779
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 484
+            },
+            "status_evaluation": {
+                "expected_status": "ANSWERED",
+                "actual_status": "ANSWERED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "6. Baggage, Check-in and Airport Procedures"
+                ],
+                "retrieved_sections": [
+                    "5. Flights: Understanding the Basics",
+                    "6. Baggage, Check-in and Airport Procedures"
+                ],
+                "matched_sections": [
+                    "6. Baggage, Check-in and Airport Procedures"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer correctly states that checked baggage allowances are not uniform across all international flights, cites the relevant factors (airline, route, cabin class, fare type, codeshare), and advises verification, matching both the expected answer and the retrieved knowledge base.",
+                "suggested_improvement": "None needed; the response fully satisfies the expected behavior.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q06",
+            "question": "What accommodation types are available, and what should travellers consider when choosing one?",
+            "answerability": "answerable",
+            "expected_answer": "Options include hotels, resorts, serviced apartments, hostels, guesthouses, homestays, villas and holiday rentals. The choice depends on privacy, facilities, location, group size, length of stay and budget. Travellers should also review actual facilities, room size, accessibility, recent guest feedback and cancellation terms rather than relying only on star ratings.",
+            "actual_answer": "The knowledge base lists the following accommodation types:\n\n- Hotels  \n- Resorts  \n- Serviced apartments  \n- Hostels  \n- Guesthouses  \n- Homestays  \n- Villas  \n- Holiday rentals  \n\nWhen selecting among these options, travellers should weigh several factors, including:\n\n1. **Privacy** – how much personal space is needed.  \n2. **Facilities** – amenities such as Wi‑Fi, on‑site activities, dining, etc.  \n3. **Location** – proximity to attractions or business centres; a central hotel can lower local transport costs, while a resort outside the city may provide more space and on‑site activities.  \n4. **Group size** – whether the accommodation can comfortably host the party.  \n5. **Length of stay** – some options (e.g., serviced apartments or holiday rentals) may be more suitable for longer visits.  \n6. **Budget** – overall cost considerations.  \n\nAdditionally, travellers are advised to look beyond star ratings and examine actual facilities, location, room size, accessibility, recent guest feedback, and cancellation terms to ensure the accommodation meets their specific needs. (Sources: Section 7 “Hotels and Accommodation Types”; Section 2 “Choosing a Destination”).",
+            "answer_status": "ANSWERED",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "7. Hotels and Accommodation Types",
+                    "page": 7,
+                    "chunk_id": "chunk_31"
+                },
+                {
+                    "section": "7. Hotels and Accommodation Types",
+                    "page": 7,
+                    "chunk_id": "chunk_35"
+                },
+                {
+                    "section": "7. Hotels and Accommodation Types",
+                    "page": 7,
+                    "chunk_id": "chunk_34"
+                },
+                {
+                    "section": "7. Hotels and Accommodation Types",
+                    "page": 7,
+                    "chunk_id": "chunk_32"
+                },
+                {
+                    "section": "2. Choosing a Destination",
+                    "page": 2,
+                    "chunk_id": "chunk_6"
+                }
+            ],
+            "retrieval_distances": [
+                0.2680490016937256,
+                0.4143178462982178,
+                0.45372188091278076,
+                0.4688084125518799,
+                0.471982479095459
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 1177
+            },
+            "status_evaluation": {
+                "expected_status": "ANSWERED",
+                "actual_status": "ANSWERED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "7. Hotels and Accommodation Types"
+                ],
+                "retrieved_sections": [
+                    "2. Choosing a Destination",
+                    "7. Hotels and Accommodation Types"
+                ],
+                "matched_sections": [
+                    "7. Hotels and Accommodation Types"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer lists all accommodation types from the knowledge base and enumerates the key selection factors exactly as expected, matching the source text. No factual errors or irrelevant content are present.",
+                "suggested_improvement": "None needed; the response fully satisfies the question and aligns with the retrieved context.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q07",
+            "question": "What is the difference between half board, full board and all-inclusive hotel meal plans?",
+            "answerability": "answerable",
+            "expected_answer": "Half board often includes breakfast and one additional meal. Full board often includes breakfast, lunch and dinner. All-inclusive packages may include selected drinks and activities, but can contain restrictions. Exact definitions vary by property, so travellers should confirm the inclusions.",
+            "actual_answer": "The supplied knowledge base defines the three common hotel meal‑plan categories as follows:\n\n* **Half board** – The room rate includes breakfast plus one additional meal (usually lunch **or** dinner).【Section: 8. Hotel Meal Plans and Inclusions】\n\n* **Full board** – The room rate includes **all three main meals**: breakfast, lunch, and dinner.【Section: 8. Hotel Meal Plans and Inclusions】\n\n* **All‑inclusive** – In addition to the meals, the package may also cover selected drinks and certain activities. However, all‑inclusive plans can have restrictions, so it’s important to verify exactly what is included (e.g., whether drinks are alcoholic, whether activities are limited, etc.).【Section: 8. Hotel Meal Plans and Inclusions】\n\nThus, the primary differences are the number of meals covered (half board = 2 meals, full board = 3 meals) and the broader scope of an all‑inclusive plan, which adds drinks and activities but may come with specific limitations.",
+            "answer_status": "ANSWERED",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "8. Hotel Meal Plans and Inclusions",
+                    "page": 8,
+                    "chunk_id": "chunk_36"
+                },
+                {
+                    "section": "8. Hotel Meal Plans and Inclusions",
+                    "page": 8,
+                    "chunk_id": "chunk_38"
+                },
+                {
+                    "section": "8. Hotel Meal Plans and Inclusions",
+                    "page": 8,
+                    "chunk_id": "chunk_37"
+                },
+                {
+                    "section": "7. Hotels and Accommodation Types",
+                    "page": 7,
+                    "chunk_id": "chunk_33"
+                },
+                {
+                    "section": "20. Customer Enquiries, Travel Assistant Rules and Glossary",
+                    "page": 20,
+                    "chunk_id": "chunk_100"
+                }
+            ],
+            "retrieval_distances": [
+                0.16437363624572754,
+                0.533661961555481,
+                0.5919014811515808,
+                0.5942714214324951,
+                0.6098849773406982
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 960
+            },
+            "status_evaluation": {
+                "expected_status": "ANSWERED",
+                "actual_status": "ANSWERED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "8. Hotel Meal Plans and Inclusions"
+                ],
+                "retrieved_sections": [
+                    "20. Customer Enquiries, Travel Assistant Rules and Glossary",
+                    "7. Hotels and Accommodation Types",
+                    "8. Hotel Meal Plans and Inclusions"
+                ],
+                "matched_sections": [
+                    "8. Hotel Meal Plans and Inclusions"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer correctly explains each meal-plan label, matches the expected content, directly addresses the user's question, and all statements are supported by the retrieved knowledge base.",
+                "suggested_improvement": "None needed; the answer already notes that definitions vary by property and advises verification.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q08",
+            "question": "What are some places and experiences highlighted in the Switzerland destination guide, and what are the current ticket prices for mountain excursions?",
+            "answerability": "partially_answerable",
+            "expected_answer": "The corpus describes Switzerland's Alpine landscapes, lakes, scenic rail journeys, villages and outdoor recreation. Lucerne is popular for its lake setting and access to nearby mountains, while Interlaken is a base for exploring the Jungfrau region and other mountain activities. The corpus does not provide current mountain-excursion ticket prices; mountain railways and cable cars may have separate charges and seasonal operating schedules.",
+            "actual_answer": "The Switzerland destination guide highlights several key places and experiences:\n\n- **Cities and gateways**: Zurich and Geneva are noted as major international gateways.  \n- **Scenic towns**: Lucerne is praised for its lake setting and easy access to nearby mountains, while Interlaken is described as a base for exploring the Jungfrau region and other mountain activities.  \n- **Natural attractions**: The guide emphasizes Alpine landscapes, lakes, villages, and outdoor recreation opportunities.  \n- **Travel experiences**: Scenic rail journeys and mountain activities (e.g., hiking, cable‑car rides) are highlighted as core experiences for visitors.\n\nRegarding **current ticket prices for mountain excursions**, the provided context only states that “mountain railways and cable cars may have separate charges or seasonal operating schedules” but does **not** include any specific price figures. Therefore, the exact current ticket prices cannot be supplied from the available information.",
+            "answer_status": "PARTIAL",
+            "abstained": false,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "14. Destination Guide: Switzerland",
+                    "page": 14,
+                    "chunk_id": "chunk_67"
+                },
+                {
+                    "section": "14. Destination Guide: Switzerland",
+                    "page": 14,
+                    "chunk_id": "chunk_69"
+                },
+                {
+                    "section": "14. Destination Guide: Switzerland",
+                    "page": 14,
+                    "chunk_id": "chunk_66"
+                },
+                {
+                    "section": "14. Destination Guide: Switzerland",
+                    "page": 14,
+                    "chunk_id": "chunk_68"
+                },
+                {
+                    "section": "14. Destination Guide: Switzerland",
+                    "page": 14,
+                    "chunk_id": "chunk_70"
+                }
+            ],
+            "retrieval_distances": [
+                0.3154767155647278,
+                0.32440268993377686,
+                0.3532765507698059,
+                0.41142332553863525,
+                0.4283738136291504
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 992
+            },
+            "status_evaluation": {
+                "expected_status": "PARTIAL",
+                "actual_status": "PARTIAL",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "14. Destination Guide: Switzerland"
+                ],
+                "retrieved_sections": [
+                    "14. Destination Guide: Switzerland"
+                ],
+                "matched_sections": [
+                    "14. Destination Guide: Switzerland"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The answer accurately lists the places and experiences described in the corpus and correctly states that current ticket prices are not provided, without fabricating any data. All statements are supported by the retrieved context.",
+                "suggested_improvement": "None needed; the response fully meets the expected behavior.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q09",
+            "question": "Which is the best hotel in Tokyo, and what is its current room rate?",
+            "answerability": "unanswerable",
+            "expected_answer": "The corpus does not identify or rank the best hotel in Tokyo and does not provide current Tokyo hotel room rates. It only provides general guidance on choosing accommodation and notes that hotel details and prices must be checked.",
+            "actual_answer": "The provided knowledge base contains general information about accommodation types, travel considerations, and descriptions of Japanese destinations, but it does not mention any specific hotels in Tokyo, nor does it provide current room rates. Because the question asks for the “best hotel in Tokyo” and its “current room rate,” and that information is not present in the supplied context, I must refrain from providing an answer.",
+            "answer_status": "ABSTAINED",
+            "abstained": true,
+            "retrieval_abstained": false,
+            "retrieved_sources": [
+                {
+                    "section": "13. Destination Guide: Japan",
+                    "page": 13,
+                    "chunk_id": "chunk_64"
+                },
+                {
+                    "section": "7. Hotels and Accommodation Types",
+                    "page": 7,
+                    "chunk_id": "chunk_31"
+                },
+                {
+                    "section": "13. Destination Guide: Japan",
+                    "page": 13,
+                    "chunk_id": "chunk_65"
+                },
+                {
+                    "section": "13. Destination Guide: Japan",
+                    "page": 13,
+                    "chunk_id": "chunk_61"
+                },
+                {
+                    "section": "13. Destination Guide: Japan",
+                    "page": 13,
+                    "chunk_id": "chunk_62"
+                }
+            ],
+            "retrieval_distances": [
+                0.4082997441291809,
+                0.554401159286499,
+                0.5705111026763916,
+                0.5765447020530701,
+                0.5795918703079224
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 430
+            },
+            "status_evaluation": {
+                "expected_status": "ABSTAINED",
+                "actual_status": "ABSTAINED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [
+                    "7. Hotels and Accommodation Types",
+                    "13. Destination Guide: Japan"
+                ],
+                "retrieved_sections": [
+                    "13. Destination Guide: Japan",
+                    "7. Hotels and Accommodation Types"
+                ],
+                "matched_sections": [
+                    "7. Hotels and Accommodation Types",
+                    "13. Destination Guide: Japan"
+                ],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "ALL_EXPECTED_SECTIONS_FOUND"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The assistant correctly identified that the knowledge base lacks any specific hotel rankings or current rates for Tokyo and therefore abstained from providing an answer, matching the expected behavior. The statement is fully supported by the retrieved context, which contains only general accommodation guidance.",
+                "suggested_improvement": "None needed; the response appropriately abstains and is concise.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        },
+        {
+            "id": "Q10",
+            "question": "What is the current price of Microsoft stock?",
+            "answerability": "unanswerable",
+            "expected_answer": "The travel knowledge corpus contains no information about Microsoft stock prices.",
+            "actual_answer": "I could not find sufficient information in my Travel Knowledge Database to answer this question.",
+            "answer_status": "ABSTAINED",
+            "abstained": true,
+            "retrieval_abstained": true,
+            "retrieved_sources": [],
+            "retrieval_distances": [
+                0.8320998549461365,
+                0.8844811916351318,
+                0.9112681746482849,
+                0.9229508638381958,
+                0.933012843132019
+            ],
+            "answer_validation": {
+                "answer_not_empty": true,
+                "answer_length": 96
+            },
+            "status_evaluation": {
+                "expected_status": "ABSTAINED",
+                "actual_status": "ABSTAINED",
+                "status_correct": true
+            },
+            "retrieval_evaluation": {
+                "expected_sections": [],
+                "retrieved_sections": [],
+                "matched_sections": [],
+                "missing_sections": [],
+                "expected_section_recall_percent": 100.0,
+                "all_expected_sections_found": true,
+                "source_match": true,
+                "retrieval_assessment": "CORRECTLY_REJECTED"
+            },
+            "judge_evaluation": {
+                "correctness_score": 5,
+                "relevance_score": 5,
+                "groundedness_score": 5,
+                "abstention_assessment": "PASS",
+                "overall_result": "PASS",
+                "reasoning": "The assistant correctly identified that the travel knowledge base lacks information about Microsoft stock prices and abstained, matching the expected behavior. The response directly addresses the user's request and is fully supported by the empty retrieved context.",
+                "suggested_improvement": "None needed; the response is appropriate and concise.",
+                "judge_status": "COMPLETED",
+                "deterministic_checks_passed": true,
+                "final_result": "PASS"
+            }
+        }
+    ]
+}
